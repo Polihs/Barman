@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu/VideoTRE.unity
+    guid: e13607435ce4a584f8ed9b7eb0df9ff2
+  - enabled: 1
+    path: Assets/Scenes/Menu/Menu.unity
+    guid: 132b4c42cf52a1e408a9a4a9385440dc
+  - enabled: 1
+    path: Assets/Scenes/Menu/Slot.unity
+    guid: b3e6bcbc39ac43f449bb518b96f107a2
+  - enabled: 1
+    path: Assets/Scenes/Scenes/Prologo/Prologo.unity
+    guid: 568a25708c7ddd341a7c1837bdcdfdc5
+  - enabled: 1
+    path: Assets/Scenes/Scenes/1/Barman - Dio Scene 1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Scenes/2/Barman - Miriam Scene 2.unity
+    guid: 705eaf63bd387ea49808e7d7dc860fe8
+  - enabled: 1
+    path: Assets/Scenes/Scenes/3/Barman - Ronny Scene 3.unity
+    guid: 780d69fc38b629841ac0bc640a895bec
+  - enabled: 1
+    path: Assets/Scenes/Scenes/4/Barman - Dio Scene 4.unity
+    guid: 5157e6c1bde6e7141b4c0f829933effe
+  - enabled: 1
+    path: Assets/Scenes/Scenes/5/Barman - Al Scene 5.unity
+    guid: a900135cadb235f458a798b43825337d
+  - enabled: 1
+    path: Assets/Scenes/Scenes/6/Barman - Aldo Scene 6.unity
+    guid: 3c455f11a1b713c43b401972774721bb
+  - enabled: 1
+    path: Assets/Scenes/Scenes/7/Barman - Fish Scene 7.unity
+    guid: 027cfba116aa65944ac2c8d7c67dc64d
+  - enabled: 1
+    path: Assets/Scenes/Scenes/8/Barman - Alcool Scene 8.unity
+    guid: 8ed9a8d1f3e74ac42a58fef79db25184
+  - enabled: 1
+    path: Assets/Scenes/Scenes/9/Barman - Gino Scene 9.unity
+    guid: c111b39ffdbd1cf419889455c364ec6f
+  - enabled: 1
+    path: Assets/Scenes/Scenes/9/Barman - Gino - Aldo Scene 9.unity
+    guid: 097786c8cdbaecb44a28acaeaa66b3e6
+  - enabled: 1
+    path: Assets/Scenes/Scenes/10/Barman - Bonny Scene 10.unity
+    guid: e9ba9aac57e6fb2458b6a7308be5e85f
+  - enabled: 1
+    path: Assets/Scenes/Scenes/10/Barman - Dio Scene 10.5.unity
+    guid: 9f2c8dc9cfb834b4e8ee322c9e4f047a
+  - enabled: 1
+    path: Assets/Scenes/Scenes/11/Barman - Al Scene 11.unity
+    guid: 437f29bcfb316864bb60da8f9c489a29
+  - enabled: 1
+    path: Assets/Scenes/Scenes/11/Barman Scene Before Ending.unity
+    guid: 78211aa28a6c766429ed3dc2ccc426d2
+  - enabled: 1
+    path: Assets/Scenes/Scenes/BadEnding/Barman - BadEnding.unity
+    guid: 3de9079db1e92894e8cba197dcfee5f6
+  - enabled: 1
+    path: Assets/Scenes/Scenes/GoodEnding/Barman - Boss Fight.unity
+    guid: ac4e0d1381137854d945285282d5ba7c
+  - enabled: 1
+    path: Assets/Scenes/Scenes/GoodEnding/Barman - GoodEnding.unity
+    guid: 73dd7f8b354c64a429d0aa7031678c8d
+  - enabled: 1
+    path: Assets/Scenes/Scenes/Crediti/Crediti.unity
+    guid: 3e6f070abcb3d634385131e6f1a091ea
+  m_configObjects: {}
